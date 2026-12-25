@@ -32,7 +32,8 @@ setups can be compared.
 Acceptance:
 - Given the same source data, when the pipeline has run, then the served datasets pass the
   same data contracts as in the local core.
-- [NEEDS CLARIFICATION: how this setup receives the shared core; parent question 1]
+- The raw tables follow the contract of the shared core, and the models come from its dbt package
+  (submodule `core/`, parent ADR-0009).
 
 ### S3 — Tear down and know the cost (P1)
 
@@ -60,12 +61,11 @@ Acceptance:
 
 ## Out of scope
 
-- The stack-independent core itself (data model, contracts, metric definitions): the parent project.
+- The shared core itself (data model, contracts, metric definitions): the repository [olist-lakehouse-core](https://github.com/dataengy/olist-lakehouse-core).
 - Production concerns: high availability, backups, fine-grained access control.
 
 ## Open questions
 
-- [NEEDS CLARIFICATION: How this setup receives the stack-independent core when cloned alone (parent question 1).]
 - [NEEDS CLARIFICATION: The limits of the edition for external storage, Kafka connectivity, Iceberg and AWS IAM (parent question 11).]
 - [NEEDS CLARIFICATION: Orchestration, serving, the semantic layer and BI: the README names none.]
 - [NEEDS CLARIFICATION: What `make run` means for a hosted workspace: which objects it creates and how it is repeated.]

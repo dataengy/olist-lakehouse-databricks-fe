@@ -74,7 +74,6 @@ C4Deployment
 
 ## Open points
 
-- How this setup receives the stack-independent core when cloned alone (parent question 1).
 - The limits of the edition for external storage, Kafka connectivity, Iceberg and AWS IAM (parent question 11).
 - Orchestration, serving, the semantic layer and BI: the README names none.
 - What `make run` means for a hosted workspace: which objects it creates and how it is repeated.

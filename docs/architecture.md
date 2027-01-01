@@ -42,7 +42,7 @@ C4Container
 
 ## Deployment
 
-The workspace is hosted by Databricks; nothing is installed by the setup. The optional integrations live outside it. What the edition allows for each of them is not known yet (parent question 11): every node marked optional may turn out to be impossible.
+The workspace is hosted by Databricks; nothing is installed by the setup. The optional integrations live outside it. The documented limits of the edition are in parent question 11 (serverless compute only, no custom workspace storage, non-commercial use); external locations, IAM credentials and managed Iceberg tables are not covered there and need a test: every node marked optional may turn out to be impossible.
 
 ```mermaid
 C4Deployment

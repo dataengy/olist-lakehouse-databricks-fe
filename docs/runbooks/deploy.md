@@ -9,6 +9,7 @@ Target picture: [architecture](../architecture.md). Requirements: [spec 001](../
 ## Before the first deployment
 
 - [ ] The specification is approved and its plan is written.
+- [ ] The limits of the edition are tested and recorded.
 - [ ] The cost drivers below are reviewed and a spending ceiling is set.
 - [ ] The teardown command exists and was tried on an empty deployment.
 
@@ -39,7 +40,7 @@ One command removes everything the deployment created. After it, none of the cos
 
 ## Cost drivers
 
-- The edition itself is free of charge.
+- The edition itself is free of charge and meant for non-commercial use. Above its quota compute stops until the limit resets.
 - The optional integrations are not: an AWS account and a Kafka service can both be billed.
 
 ## Troubleshooting

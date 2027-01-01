@@ -66,12 +66,16 @@ Acceptance:
 
 ## Open questions
 
-- [NEEDS CLARIFICATION: The limits of the edition for external storage, Kafka connectivity, Iceberg and AWS IAM (parent question 11).]
+- [NEEDS CLARIFICATION: The limits of the edition for external storage, Kafka connectivity, Iceberg and AWS IAM: partly documented, not tested; see the architecture page (parent question 11).]
+- [NEEDS CLARIFICATION: Whether the SQL of the shared core runs on Databricks: it was checked on DuckDB and ClickHouse only.]
 - [NEEDS CLARIFICATION: Orchestration, serving, the semantic layer and BI: the README names none.]
 - [NEEDS CLARIFICATION: What `make run` means for a hosted workspace: which objects it creates and how it is repeated.]
+- [NEEDS CLARIFICATION: Contracts of the served marts. FR-004 needs them; the core covers only the raw tables (parent question 17).]
 
 ## Done when
 
+- [ ] The limits record has a dated test result for each capability the setup wants (FR-006).
+- [ ] Every optional integration is documented, and the setup passes without it (FR-007).
 - [ ] From a clean clone, `make init`, `make doctor` and `make run` succeed.
 - [ ] Every URL on the run page answers.
 - [ ] The served datasets pass the shared data contracts.

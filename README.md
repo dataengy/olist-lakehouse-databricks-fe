@@ -18,6 +18,7 @@ From the first paragraph above; "open" where it is silent and a specification ha
 | Capability | Technology |
 |---|---|
 | Platform | Databricks Free Edition |
+| Transformation | dbt package of the shared core (ADR-0009 in the parent) |
 | Access to external resources | AWS IAM, optional |
 | Events | Kafka, optional |
 | Open table format | Iceberg, optional |
